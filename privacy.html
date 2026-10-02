@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Easylock Parental Controls — Privacy Policy</title>
+  <style>
+    body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #222; background: #fff; }
+    h1 { color: #14627d; }
+    h2 { margin-top: 1.6em; }
+    .updated { color: #777; font-size: 0.9em; }
+    table { border-collapse: collapse; width: 100%; margin: 1em 0; }
+    th, td { text-align: left; border-bottom: 1px solid #ddd; padding: 8px 6px; vertical-align: top; }
+    th { font-weight: 600; }
+    a { color: #14627d; }
+    @media (prefers-color-scheme: dark) {
+      body { background: #111; color: #e6e6e6; }
+      h1, a { color: #6fc3dd; }
+      th, td { border-color: #333; }
+      .updated { color: #999; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Easylock Parental Controls Privacy Policy</h1>
+  <p class="updated">Last updated: October 1, 2026</p>
+
+  <p>Easylock Parental Controls ("Easylock") is an iPhone app that lets a parent limit the apps on a child's phone and answer the child's requests for more time. It is published by Avram E. Frisch. Easylock is designed to work without accounts, servers of our own, analytics or advertising, and to keep as little information as possible.</p>
+
+  <h2>Information Easylock stores</h2>
+
+  <p>Easylock keeps two kinds of information, both of which stay under your control.</p>
+
+  <h3>On the phones themselves</h3>
+  <p>Settings such as which apps are limited, the daily limit, lock times, how often a child may ask for more time, the parent PIN (stored only as a salted hash), and the family code are stored on the phone where they were entered. They are never uploaded. Which apps are limited is stored using Apple's Screen Time tokens, which are opaque identifiers that only the child's phone can interpret.</p>
+
+  <h3>In your iCloud account</h3>
+  <p>When a child asks for more time, and when a parent answers, Easylock writes a small record to Apple's CloudKit public database under a random family identifier that is part of your family code. Each record contains:</p>
+  <table>
+    <tr><th>Field</th><th>What it is</th></tr>
+    <tr><td>Family identifier</td><td>A random value created when the family was set up. It does not identify a person or an Apple Account.</td></tr>
+    <tr><td>Device identifier</td><td>A random value created by Easylock on each phone. It is not the phone's hardware identifier or advertising identifier.</td></tr>
+    <tr><td>Child's first name</td><td>Only if a parent typed one during setup, so the parent's phone can say who is asking.</td></tr>
+    <tr><td>Minutes requested or granted, the decision, and a timestamp</td><td>The content of the request or answer.</td></tr>
+    <tr><td>Signature</td><td>A code that lets the child's phone verify an answer came from a parent in the family.</td></tr>
+  </table>
+  <p>These records are deleted automatically about 48 hours after they are created. Records are stored by Apple as part of iCloud and are subject to <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. We do not operate any server of our own and cannot read these records.</p>
+
+  <h2>Information Easylock does not collect</h2>
+  <ul>
+    <li>No Screen Time data. Easylock never reads how long apps are used, which websites are visited, or anything else about activity on the phone. It only applies the parent's limits.</li>
+    <li>No contact details, location, photos, contacts, messages, or browsing history.</li>
+    <li>No analytics, crash reporting services, advertising, or tracking of any kind.</li>
+    <li>No accounts. There is nothing to sign up for.</li>
+  </ul>
+
+  <h2>Notifications</h2>
+  <p>Easylock uses Apple Push Notification service, through iCloud, so a parent's phone learns about a new request and a child's phone learns about an answer. Apple handles delivery. Notification contents are limited to the fact that a request or answer exists.</p>
+
+  <h2>Screen Time and Family Controls</h2>
+  <p>Easylock uses Apple's Family Controls, Managed Settings and Device Activity frameworks solely to apply the limits a parent has chosen on the child's phone. Information from these frameworks is used only on the device and only for that purpose. It is not transmitted, sold, or used for advertising, and it is not shared with anyone.</p>
+
+  <h2>Children</h2>
+  <p>Easylock is made for parents. The only information about a child it handles is the optional first name a parent enters and the time requests described above. We do not knowingly collect personal information from children, and the app has no features that ask a child for information about themselves.</p>
+
+  <h2>Your choices</h2>
+  <ul>
+    <li>Leave the child's name blank during setup and no name is ever stored or sent.</li>
+    <li>"Reset this phone" or "Remove all limits and reset" in the app deletes everything Easylock stored on that phone.</li>
+    <li>Request and answer records in iCloud expire on their own within about 48 hours.</li>
+  </ul>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be posted at this address with an updated date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about privacy: <a href="mailto:frischa@avifrischlaw.com">frischa@avifrischlaw.com</a></p>
+</body>
+</html>
