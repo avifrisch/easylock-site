@@ -1,0 +1,9 @@
+{
+  "name": "Easylock for parents",
+  "short_name": "Easylock",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f5f7",
+  "theme_color": "#4f46e5"
+}

@@ -23,9 +23,9 @@
 </head>
 <body>
   <h1>Easylock Parental Controls Privacy Policy</h1>
-  <p class="updated">Last updated: October 1, 2026</p>
+  <p class="updated">Last updated: December 10, 2026</p>
 
-  <p>Easylock Parental Controls ("Easylock") is an iPhone app that lets a parent limit the apps on a child's phone and answer the child's requests for more time. It is published by Avram E. Frisch. Easylock is designed to work without accounts, servers of our own, analytics or advertising, and to keep as little information as possible.</p>
+  <p>Easylock Parental Controls ("Easylock") is an iPhone app that lets a parent limit the apps on a child's phone and answer the child's requests for more time. It is published by Avram E. Frisch. Easylock is designed to work without accounts, analytics or advertising, and to keep as little information as possible. The iPhone app uses no server of ours; the optional web page for parents uses one small relay, described below.</p>
 
   <h2>Information Easylock stores</h2>
 
@@ -44,7 +44,24 @@
     <tr><td>Minutes requested or granted, the decision, and a timestamp</td><td>The content of the request or answer.</td></tr>
     <tr><td>Signature</td><td>A code that lets the child's phone verify an answer came from a parent in the family.</td></tr>
   </table>
-  <p>These records are deleted automatically about 48 hours after they are created. Records are stored by Apple as part of iCloud and are subject to <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. We do not operate any server of our own and cannot read these records.</p>
+  <p>These records are deleted automatically about 48 hours after they are created. Records are stored by Apple as part of iCloud and are subject to <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. The iPhone app does not use any server of ours.</p>
+
+  <h2>Easylock on the web</h2>
+
+  <p>A parent can also answer requests from a web browser at <a href="parent/">avifrisch.github.io/easylock-site/parent</a>. This is optional. If you use it:</p>
+
+  <ul>
+
+    <li>Your family code is stored in that browser only, and is never sent to us. The browser uses it to sign your answers, the same way a parent's iPhone does.</li>
+
+    <li>The page reads and saves your family's Easylock records in iCloud through a relay we run on Cloudflare. The relay sees the family identifier and the same records described above. It does not keep them, and it cannot create an answer your children's devices would accept.</li>
+
+    <li>As with any website, Cloudflare and GitHub (which hosts the page) process your IP address to deliver it. We do not use it to identify you and add no analytics or tracking.</li>
+
+    <li>"Unlink this browser" in the page's Settings removes the family code from the browser.</li>
+
+  </ul>
+
 
   <h2>Information Easylock does not collect</h2>
   <ul>
