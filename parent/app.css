@@ -39,3 +39,4 @@ details summary { cursor: pointer; color: var(--muted); margin-top: 8px; }
 #toast { position: fixed; left: 50%; bottom: max(env(safe-area-inset-bottom), 16px); transform: translateX(-50%);
          background: var(--text); color: var(--bg); padding: 10px 16px; border-radius: 12px; max-width: 90vw; }
 .error { color: var(--lock); }
+select { background: var(--bg); color: var(--text); border: 1px solid var(--line); }
